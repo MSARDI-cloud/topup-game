@@ -1,59 +1,118 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <h1 align="center">APPLIKASI BERBENTUK WEB PLATFOM JUAL BELI DIAMON GAME ONLINE</h1>
+  <p align="center">
+    Aplikasi web modern, cepat, dan responsif untuk solusi menambah pengalaman bermain game anda.
+  </p>
 </p>
 
-## About Laravel
+<p align="center">
+  <a href="#"><img src="https://img.shields.io/badge/Laravel-v11-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"></a>
+  <a href="#"><img src="https://img.shields.io/badge/PHP-v8.2-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"></a>
+ 
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 📝 Deskripsi Web
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+web ini adalah platform layanan top-up game modern dan praktis yang dirancang untuk memudahkan para gamer dalam mengisi ulang diamond serta voucher game favorit secara cepat dan aman. Dilengkapi dengan panel kontrol admin yang interaktif, platform ini menyajikan pengelolaan data game, paket top-up, hingga laporan transaksi secara transparan dan terstruktur. Dengan antarmuka yang responsif, intuitif, dan efisien, web menghadirkan pengalaman transaksi digital terbaik baik bagi pengguna maupun pengelola sistem.
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## ⚡ Fitur Utama Website Chirper
+Manajemen Data Game (Kelola Game):
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Fitur untuk menambah, memperbarui (edit), dan menghapus data game aktif beserta judul, nama developer, deskripsi, dan gambar banner game.
 
-## Laravel Sponsors
+Pengelolaan Paket Top-Up Diamond:
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+Sistem untuk mengatur variasi paket diamond atau voucher lengkap dengan nominal jumlah dan daftar harga untuk setiap game.
 
-### Premium Partners
+Admin Control Panel & Ringkasan Statistik:
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+Dashboard interaktif khusus admin untuk memantau ringkasan data penting secara real-time, seperti jumlah total game aktif, total paket diamond, dan jumlah pesanan/transaksi.
 
-## Contributing
+Ekspor Laporan Transparan (PDF):
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Fitur cetak dan unduh ringkasan data dashboard/paket langsung ke dalam format dokumen PDF secara otomatis dengan satu kali klik.
 
-## Code of Conduct
+Sistem Autentikasi & Keamanan:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Fitur login/register berbasis akses akun (middleware auth) untuk memastikan panel kontrol admin aman dari akses yang tidak berwenang.
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 🖼️ Tangkapan Layar (Screenshots)
 
-## License
+<p align="center">
+  <img src="https://via.placeholder.com/800x450.png?text=Tampilan+Dashboard+Utama" alt="Dashboard Preview" width="100%">
+</p>
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<details>
+<summary>🔍 Klik di sini untuk melihat screenshot halaman lainnya</summary>
+
+| Halaman Login | Halaman Kelola Data |
+| :---: | :---: |
+| <img src="https://via.placeholder.com/400x250.png?text=Login+Page" width="100%"> | <img src="https://via.placeholder.com/400x250.png?text=Data+Management" width="100%"> |
+
+</details>
+
+---
+
+## 👤 Identitas Pembuat
+
+| Informasi | Detail |
+| :--- | :--- |
+| **Pengembang** | **Sardi** |
+| **NIM** | **230170152** |
+| **kelas** | **Pemrograman webb lanjut** |
+| **GitHub** | [@MSARDI-cloud](https://github.com/MSARDI-cloud) |
+
+---
+
+## ⚙️ Cara Instalasi & Menjalankan Aplikasi
+
+Ikuti langkah-langkah berikut untuk menjalankan projek ini di lingkungan lokal kamu:
+
+
+## 🖼️ dokumentasi (Dari segi user)
+<img width="960" height="540" alt="Screenshot 2026-07-24 231327" src="https://github.com/user-attachments/assets/f0cb4231-618f-4eec-aff2-55a1abc15857" />
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/dec9c797-df45-416b-8c4f-30fdcd6bad3a" />
+
+<img width="960" height="540" alt="Screenshot 2026-07-24 231712" src="https://github.com/user-attachments/assets/2a2375ae-022d-4cf2-8246-a0748c2abfed" />
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/87364214-470a-4649-85ce-dd214b598368" />
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/c1e2f823-155c-4df0-9da3-af6799bad730" />
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/9a4de0f9-140d-4671-bf3c-7fc137fa3ed0" />
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/5f87d38d-32e6-4f4c-a56a-f35983b9cb4c" />
+
+## 🖼️ dokumentasi (Dari segi admin)
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/67f55e84-292a-485b-ad82-d739a9838452" />
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/20612677-ef5c-4c16-a385-1ae0064ab186" />
+
+<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/61fca0f0-721a-4ff2-975c-c438e76ad2a4" />
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/fb2c85b4-fed0-42c9-9dd0-685c4b3dad60" />
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/0a105837-9c23-4919-93af-b5d8035278bf" />
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/9cfcf824-6b53-4810-9321-dd2193b75548" />
+
+
+## 🖼️ dokumentasi (pengelolaan akun)
+<img width="501" height="356" alt="image" src="https://github.com/user-attachments/assets/c99d0419-faa6-459b-9152-be6b89f05671" />
+
+| **akun demo** | **sandi** |
+| :--- | :--- |
+| **sardi@gmail.com** | **12345678** |
+| **uden@gmail.com** | **123451212** |
+
+
+### 1. Clone Repositori
+```bash
+git clone [https://github.com/MSARDI-cloud/nama-projek.git](https://github.com/MSARDI-cloud/nama-projek.git)
+cd nama-projek
