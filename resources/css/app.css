@@ -1,0 +1,49 @@
+<<<<<<< HEAD
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+=======
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+
+@theme {
+    
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --animate-fade-out: fade-out 4s ease-in-out forwards;
+
+    @keyframes fade-out {
+        0%, 70% {
+            opacity: 1;
+        }
+        100% {
+            opacity: 0;
+            pointer-events: none;
+        }
+    }
+}
+@theme {
+    /* Font yang sudah Anda buat tadi */
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+
+    /* MENAMBAHKAN ANIMASI CUSTOM DI SINI */
+    --animate-wiggle: wiggle 1s ease-in-out infinite;
+    --animate-float: float 3s ease-in-out infinite;
+
+    @keyframes wiggle {
+        0%, 100% { transform: rotate(-8deg); }
+        50% { transform: rotate(8deg); }
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+    }
+}
+>>>>>>> 7271e42f285c4534a48eb48ea7641a2bfd096c31
